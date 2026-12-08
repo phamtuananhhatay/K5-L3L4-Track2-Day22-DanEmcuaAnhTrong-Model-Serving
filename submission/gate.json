@@ -1,6 +1,6 @@
 {
- "max_mean_kld": null,
- "min_same_top_pct": null,
- "max_vi_drop_pts": null,
- "why": ""
+ "max_mean_kld": 0.05,
+ "min_same_top_pct": 90,
+ "max_vi_drop_pts": 5,
+ "why": "Chọn các ngưỡng minh hoạ của README làm tiêu chí trước phép đo: giới hạn mean KLD ở 0,05 và yêu cầu trùng top-1 ít nhất 90% để kiểm soát sai lệch phân phối; chỉ chấp nhận giảm tối đa 5 điểm phần trăm trên tác vụ tiếng Việt so với bản tham chiếu. Với 30 câu, mức này cho phép giảm tối đa một câu đúng. Đây là tiêu chí của bài lab, chưa phải bằng chứng đủ cho triển khai thực tế."
 }
